@@ -10,7 +10,6 @@ Ces 3 parties s'assemblent comme un puzzle pour le squelette, avec des vis pour 
 
 <img src="./imagesWiki/StructureChevronCoque.png" alt="Armature du Zéphyr" width=400/>
 
-
 <img src="./imagesWiki/Squelette.png" alt="Squelette du Zéphyr" width=400/>
 
 La coque est composée de 5 boites numérotées de **1** à **5** aux sections de coques 
@@ -92,4 +91,4 @@ Pour la dérive, on prend 2 mm de marge pour l'étanchéité avec le raccord de 
 
 Pour faire une structure plus solide, on assemble les 4 morceaux sur les bords longs (Cf schéma ci-dessous), ainsi, on ajoute donc 30 mm de largeur.
 
-<img src="https://lh5.googleusercontent.com/BnY1La2ZSUeIE4b4Qz6PUOlegXTWXU3WnrKs_aX_Sks5fzF99S9HNgkGzcZPPP-w3YvbWcbNNlMlmhXn5lu6ZmxY-R7NPLvdt47jj0AH4mxsTO_BYAe2witWoUxGpNJs=w1280" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
+<img src="./imagesWiki/VueEclateeDerive.png" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
