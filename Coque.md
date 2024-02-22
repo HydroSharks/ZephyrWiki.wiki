@@ -8,10 +8,10 @@ Pour sa construction, la coque se décompose en 3 parties distinctes :
 
 Ces 3 parties s'assemblent comme un puzzle pour le squelette, avec des vis pour l'armature et avec de la colle pour la forme.
 
-<img src="https://lh5.googleusercontent.com/zU3_ZRFw7c_RpOZzWoaBu-96QRkTeEgyCGM-w4RbHyM2-iEDAZPNjGbGI-Wlm9Oa4TDPMFGJXIKhpnmuVKeRi1LvPgq8MnG_ZlIAvCpMKz58jfnCjI_08FhumBJO-T0Osw=w1280" alt="Armature du Zéphyr" width=400 title="Armature du Zéphyr" />
+<img src="https://lh5.googleusercontent.com/zU3_ZRFw7c_RpOZzWoaBu-96QRkTeEgyCGM-w4RbHyM2-iEDAZPNjGbGI-Wlm9Oa4TDPMFGJXIKhpnmuVKeRi1LvPgq8MnG_ZlIAvCpMKz58jfnCjI_08FhumBJO-T0Osw=w1280" alt="Armature du Zéphyr" width=400 title="Armature du Zéphyr">
 
 
-<img src="https://lh6.googleusercontent.com/Qk3mhddSTMGqvEkgtFfcsigjztJLJ6QFN5rRPyCF9V8aDVSCSRHc-_Sk6f8bVEhQuzpbOdGG_5fPri1GQvC1I48WQS6NKdSI7DluDFSYJP6a-3QPR2GQ9s4WXOWr__vgaQ=w1280" alt="Squelette du Zéphyr" width=400 height="auto" title="Squelette du Zéphyr" />
+<img src="https://lh6.googleusercontent.com/Qk3mhddSTMGqvEkgtFfcsigjztJLJ6QFN5rRPyCF9V8aDVSCSRHc-_Sk6f8bVEhQuzpbOdGG_5fPri1GQvC1I48WQS6NKdSI7DluDFSYJP6a-3QPR2GQ9s4WXOWr__vgaQ=w1280" alt="Squelette du Zéphyr" width=400 height="auto" title="Squelette du Zéphyr">
   
 La coque est composée de 5 boites numérotées de **1** à **5** aux sections de coques 
 
