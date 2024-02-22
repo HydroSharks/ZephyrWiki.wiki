@@ -7,5 +7,11 @@
 
 ## Structuration du wiki
 
-Chaque partie importante du Zéphyr sera documentée dans des pages distinctes.
-La liste des pages figure ci dessous :
+Chaque partie importante du Zéphyr sera documentée dans une page distincte.
+
+<details>
+<summary>Liste des pages du wiki</summary>
+- [[Coque|Coque]]
+</details>
+
+
