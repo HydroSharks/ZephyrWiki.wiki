@@ -12,6 +12,8 @@ Ces 3 parties s'assemblent comme un puzzle pour le squelette, avec des vis pour 
 
 
 <img src="https://lh6.googleusercontent.com/Qk3mhddSTMGqvEkgtFfcsigjztJLJ6QFN5rRPyCF9V8aDVSCSRHc-_Sk6f8bVEhQuzpbOdGG_5fPri1GQvC1I48WQS6NKdSI7DluDFSYJP6a-3QPR2GQ9s4WXOWr__vgaQ=w1280" alt="Squelette du Zéphyr" width=400/>
+
+
 La coque est composée de 5 boites numérotées de **1** à **5** aux sections de coques 
 
 | Boite | N° Section | Description |
