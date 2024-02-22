@@ -5,3 +5,7 @@
 * Expliquer le fonctionnement du Zephyr;
 * Avoir un historique des différentes actions menées et justifier ces choix.
 
+## Structuration du wiki
+
+Chaque partie importante du Zéphyr sera documentée dans des pages distinctes.
+La liste des pages figure ci dessous :
