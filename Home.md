@@ -13,7 +13,9 @@ Chaque partie importante du Zéphyr sera documentée dans une page distincte.
 <summary>Liste des pages du wiki</summary>
 
 - [Page Coque](Coque)
+- [Page voile](Voile)
 - [Page Électricité](Electricite)
+- [Page équipement](Equipement)
 </details>
 
 
