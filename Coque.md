@@ -8,9 +8,9 @@ Pour sa construction, la coque se décompose en 3 parties distinctes :
 
 Ces 3 parties s'assemblent comme un puzzle pour le squelette, avec des vis pour l'armature et avec de la colle pour la forme.
 
-<img src="./imagesWiki/StructureChevronCoque.png" alt="Armature du Zéphyr" width=400/>
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/StructureChevronCoque.png?raw=true" alt="Armature du Zéphyr" width=400/>
 
-<img src="./imagesWiki/Squelette.png" alt="Squelette du Zéphyr" width=400/>
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/Squelette.png?raw=true" alt="Squelette du Zéphyr" width=400/>
 
 La coque est composée de 5 boites numérotées de **1** à **5** aux sections de coques 
 
@@ -44,6 +44,12 @@ Dans cette boite : tous les équipements peuvent être retrouvés [ici](Equipeme
 - Accéléromètre
 - Boussole magnétique
 - 
+
+Une station suspendue sur amortisseur afin de remplir de rôle de plateforme anti-choc devra être conçu pour accrocher les composants électroniques du bateau dans cette boite.
+
+| **La réflexion s'est arrêter ici :** |
+| ----- |
+| Faire une plateforme complètement suspendue est inutile, c'est-à-dire qu'il n'est pas nécessaire d'annuler les mouvements de rotation car cela rajouterais beaucoup de complexité au système alors qu'un PC ne craint pas de fonctionner penché s'il est bien ventilé. La plateforme aura donc pour cahier des charges d'annuler les chocs liés à la retombée du bateau sur l'eau. Il reste donc à dimensionner les amortisseurs en fonction des chocs auxquels le Zéphyr pourrait s'attendre. |
 
 ## Boite N°2
 
@@ -91,4 +97,4 @@ Pour la dérive, on prend 2 mm de marge pour l'étanchéité avec le raccord de 
 
 Pour faire une structure plus solide, on assemble les 4 morceaux sur les bords longs (Cf schéma ci-dessous), ainsi, on ajoute donc 30 mm de largeur.
 
-<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/VueEclateeDerive.png" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/VueEclateeDerive.png?raw=true" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
