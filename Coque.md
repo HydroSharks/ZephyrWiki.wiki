@@ -91,4 +91,4 @@ Pour la dérive, on prend 2 mm de marge pour l'étanchéité avec le raccord de 
 
 Pour faire une structure plus solide, on assemble les 4 morceaux sur les bords longs (Cf schéma ci-dessous), ainsi, on ajoute donc 30 mm de largeur.
 
-<img src="./imagesWiki/VueEclateeDerive.png" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/VueEclateeDerive.png" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
