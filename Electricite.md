@@ -4,7 +4,7 @@ Le bateau est alimenté en électricité par deux panneaux solaires de 300 W (Vo
 
 
 
-### Cahier des charges - Autonomie énergétique
+## Cahier des charges - Autonomie énergétique
 
 | Fonction | Critère | Niveau | Flexibilité |
 | ----- | ----- | ----- | ----- |
@@ -22,5 +22,26 @@ Le bateau est alimenté en électricité par deux panneaux solaires de 300 W (Vo
 
 
 
-
 # Schéma électrique
+
+> [!WARNING]
+> Le schéma électrique est à compléter. Il ne représente pas toutes les connexions à ce jour !
+
+## Esquisse du schéma électrique du Zéphyr
+
+### Complet
+
+Représente les connexions des différents éléments du Zéphyr  
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/electrical_diagram.png?raw=true" alt="Squelette du Zéphyr" width=400/>
+
+### Puissance
+Représente les connexions pour transmettre du courant aux éléments du Zéphyr  
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/power_diagram.png?raw=true" alt="Squelette du Zéphyr" width=400/>
+
+### Information
+Représente les connexions pour transmettre de l'information aux éléments du Zéphyr  
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/info_diagram.png?raw=true" alt="Squelette du Zéphyr" width=400/>
+
