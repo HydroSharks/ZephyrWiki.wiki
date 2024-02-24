@@ -1,18 +1,15 @@
 Cette page est dédiée à la coque !
 # Généralités
 
-Pour sa construction, la coque se décompose en 3 parties distinctes : 
-* Le **squelette** en contre plaqué marine
+Pour sa construction, la coque se décompose en 4 parties distinctes : 
+* Le **squelette** en contre plaqué marine 5 mm
 * L'**armature** en chevron
 * La **forme** de la coque en polystyrène
+* Le **nez** du Zéphyr démontable
 
-Ces 3 parties s'assemblent comme un puzzle pour le squelette, avec des vis pour l'armature et avec de la colle pour la forme.
+Les 3 premières parties s'assemblent comme un puzzle pour le squelette, avec des vis pour l'armature et avec de la colle pour la forme. La dernière vient se fixer sur l'armature à l'avant du bateau.
 
-<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/StructureChevronCoque.png?raw=true" alt="Armature du Zéphyr" width=400/>
-
-<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/Squelette.png?raw=true" alt="Squelette du Zéphyr" width=400/>
-
-La coque est composée de 5 boites numérotées de **1** à **5** aux sections de coques 
+La coque est composée de 5 parties vides nommées *boites* numérotées de **1** à **5**. Chaque boite possède une fonction.  
 
 | Boite | N° Section | Description |
 |-----|-----|-----|
@@ -26,6 +23,18 @@ La coque est composée de 5 boites numérotées de **1** à **5** aux sections d
 La boite N°1 sera complètement étanche et séparée des autres boites, une boite d'acquisition devra être faite sur mesure pour acheminer toutes les connectiques et les câbles d'alimentation aux différents éléments de cette boite.
 
 Les boites suivantes, à savoir les boites N°2 à N°5 seront étanches les unes des autres dans le bas. Par contre, elles seront toutes reliées par les câbles d'alimentation électrique d'alimentation et d'information. (Pour plus d'information voir [Page Électricité](Electricite))
+
+# Squelette
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/Squelette.png?raw=true" alt="Squelette du Zéphyr" width=400/>
+
+# Armature
+
+L'armature est composée de deux types de chevrons, les plus gros en haut sont des chevrons de 50x75 mm traités en classe 2. Ceux du bas sont des chevrons de 38x63 ou 38x60 les côtes n'étant pas précises.  
+C'est 4 chevrons traversent tout le bateau de l'avant à l'arrière. Sur ces chevrons sont fixés des **hauteurs**, les renforts verticaux et des **traverses**, les renforts horizontaux. À l'avant on retrouve un système de chevron afin de fixer le nez du Zéphyr qui est démontable.
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/StructureChevronCoque.png?raw=true" alt="Armature du Zéphyr" width=400/>
+
 
 
 # Description plus précise de l'organisation des boites
@@ -45,11 +54,12 @@ Dans cette boite : tous les équipements peuvent être retrouvés [ici](Equipeme
 - Boussole magnétique
 - 
 
+### Plateforme suspendue
 Une station suspendue sur amortisseur afin de remplir de rôle de plateforme anti-choc devra être conçu pour accrocher les composants électroniques du bateau dans cette boite.
 
-| **La réflexion s'est arrêter ici :** |
-| ----- |
-| Faire une plateforme complètement suspendue est inutile, c'est-à-dire qu'il n'est pas nécessaire d'annuler les mouvements de rotation car cela rajouterais beaucoup de complexité au système alors qu'un PC ne craint pas de fonctionner penché s'il est bien ventilé. La plateforme aura donc pour cahier des charges d'annuler les chocs liés à la retombée du bateau sur l'eau. Il reste donc à dimensionner les amortisseurs en fonction des chocs auxquels le Zéphyr pourrait s'attendre. |
+> [!TIP] Réflexion 
+> *Faire une plateforme complètement suspendue est inutile. Il n'est pas nécessaire d'amortir les mouvements de rotation, cela rajouterais beaucoup de complexité au système alors que les PC ne craignent pas de fonctionner penchés s'ils sont biens ventilés.*
+> *La plateforme aura donc pour cahier des charges d'annuler les chocs liés à la retombée du bateau sur l'eau. Il reste donc à dimensionner les amortisseurs en fonction des chocs auxquels le Zéphyr pourrait s'attendre.*
 
 ## Boite N°2
 
@@ -93,8 +103,33 @@ Partie à réaliser après le projet de 1A
 
 # Dérive
 
-Pour la dérive, on prend 2 mm de marge pour l'étanchéité avec le raccord de stratification et 1 cm de plus pour avoir une marge pour positionner la dérive plus facilement. On arrive donc à une longueur intérieure de 410 mm.
+La dérive se logera dans un puits de dérive et sera statique. Elle sera fixée par 3 vis (*M16 pour le moment*) pour que chaque vis soit supporte un effort (principe d'un tabouret à 3 pieds) et que les moments induits par l'eau sur la dérive soit annuler efficacement. Les trois vis sont situées au-dessus de la ligne de flottaison pour un poids total de la coque de **540 kg**.  
 
-Pour faire une structure plus solide, on assemble les 4 morceaux sur les bords longs (Cf schéma ci-dessous), ainsi, on ajoute donc 30 mm de largeur.
+Les dimensions de la dérive sont données par la mise en plan suivante (Conception 3D sur Fusion360 : "*Derive/DeriveZephyr*") :
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/PlanDerive1.png?raw=true" width=400 alt="Plan 1/2 de la dérive" title="Plan dérive 1/2">
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/PlanDerive2.png?raw=true" width=400 alt="Plan 2/2 de la dérive" title="Plan dérive 2/2">
+
+
+## Puits de dérive
+
+Pour calculer les dimensions du puits de dérive, on a pris 2 mm de marge de chaque côté pour l'étanchéité avec le raccord de stratification et 1 cm de plus pour avoir une marge pour positionner la dérive plus facilement. On arrive donc à une longueur intérieure de 410 mm.
+
+Pour faire une structure plus solide, tout le puits de dérive sera fait en contre plaqué marine okoumé de 15 mm d'épaisseur. Pour le construire, on colle et vis les deux parties *left side bottom* à la *left side* (idem pour les pièces "*right ...*") puis on assemble les parties en collant et vissant *front* et *back* sur les *left side* et *right side* assemblées (Cf schémas ci-dessous). La partie *top* se vis avec un joint en néoprène. **Les vis restent à placer sur la conception.**
 
 <img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/VueEclateeDerive.png?raw=true" width=400 alt="Vue 3D du puits de dérive" title="Vue 3D du puits de dérive">
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/PlanPuitsDeDevrive.png?raw=true" width=400 alt="Plan du puits de dérive" title="Plan du puits de dérive">
+
+
+## Montage
+
+Pour monter la dérive, la solution envisagée (24/02/2024) est de lever le bateau à l'aide de poulies directement sur la remorque, on y glisse ensuite la dérive dans le puits et on visse cette dernière en s'assurant que les joints sont biens mis pour étanchéifier ses points de fixation. Cela nécessitera au moins 2 personnes.  
+On peut facilite le montage en ajoutant des aimants dans le puits de dérive et dans la dérive afin de la guider.
+
+
+> [!TIP] Réflexion
+> *Les solutions écartées sont de mettre la dérive une fois le bateau dans l'eau à l'aide d'un plongeur. Cette solution est dangereuse pour le plongeur car le bateau ne pèsera pas moins de 600 kg une fois tout monté avec ses lests et nous n'en auront aucun contrôle au moment de la mettre. De plus, il faudrait, pour facilité le montage de la dérive un système de clips (déjà pensé, cf image ci-dessous ou conception 3D sur Fusion360 : Derive/Derive auto-lock) mais bien plus difficile à mettre en œuvre.*  
+> <img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/PuitsDeriveAutoLock.png?raw=true" width=400 alt="Plan du puits de dérive auto-lock" title="Plan du puits de dérive auto-lock">  
+> *Les parties rouges sont des goupilles (optionnelles), la dérive tient grâce à des encoches et une barre de retenu. Pour facilité le montage, des aimants ont été incrustés dans le puits de dérive et dans la dérive.*
