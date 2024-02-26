@@ -57,7 +57,7 @@ Dans cette boite : tous les équipements peuvent être retrouvés [ici](Equipeme
 ### Plateforme suspendue
 Une station suspendue sur amortisseur afin de remplir de rôle de plateforme anti-choc devra être conçu pour accrocher les composants électroniques du bateau dans cette boite.
 
-> [!TIP] Réflexion 
+> [!TIP]
 > *Faire une plateforme complètement suspendue est inutile. Il n'est pas nécessaire d'amortir les mouvements de rotation, cela rajouterais beaucoup de complexité au système alors que les PC ne craignent pas de fonctionner penchés s'ils sont biens ventilés.*
 > *La plateforme aura donc pour cahier des charges d'annuler les chocs liés à la retombée du bateau sur l'eau. Il reste donc à dimensionner les amortisseurs en fonction des chocs auxquels le Zéphyr pourrait s'attendre.*
 
