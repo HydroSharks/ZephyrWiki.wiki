@@ -1,8 +1,23 @@
 # Généralités
 
-Le bateau est alimenté en électricité par deux panneaux solaires de 300 W (Voir si on ne peut pas trouver mieux. Choisi le *30/07/2023*)
+Le bateau est alimenté en électricité par deux panneaux solaires de 300 W.  
 
+> [!TIP]  
+> Voir si on ne peut pas trouver mieux car choisi le *30/07/2023*  
 
+Deux faisceaux de câbles sont prévues, 1 pour les câbles de puissance et un autre pour les câbles d'informations. Pour éviter la déformation des signaux par les champs électromagnétiques des câbles de puissances, les deux faisceaux seront séparés de chaque côté des boites. (Cf rendu provisoire ci-dessous)  
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/FaisceauxElectrique.png?raw=true" alt="Rendu provisoire des faisceaux électrique" width=400/>  
+
+Le faisceau de puissance est représenté en rouge. Les câbles de puissance représentent tous les câbles qui n'ont pour unique vocation d'alimenter les différents équipements.  
+Le faisceau d'information est représenté en bleu. Les câbles d'information sont tous les câbles qui transmettent de l'information aux équipements, cela peut être des données ou des ordres. Par exemple, les données de la baie de capteurs envoyés au PC ou les directives données par le PC pour commander les vérins, les moteurs ou tout autre équipement.  
+Pour éviter le bruit dans les signaux, surtout ceux qui nécessitent une grande précision, il est nécessaire de blinder certain des câbles (coût plus élevé).
+
+Les faisceaux électriques sont des tubes en PVC avec des raccords en **T** pour dispatcher les bons câbles dans les bonnes boites. Ils seront placés le plus haut possible pour qu'en cas d'avarie, l'eau ne puissent pas rentrer dedans facilement.  
+
+De plus, la baie de capteur est alimenté par le haut de chaque côté par un flexible étanche, un pour l'information et un pour la puissance comme toujours (Se référer à l'[arrangement](BaieDeCapteur#arrangement) de la baie de capteur pour plus de détail). D'où le choix de faire passer les faisceaux à l'extérieur.
+
+# Cahiers des charges
 
 ## Cahier des charges - Autonomie énergétique
 
