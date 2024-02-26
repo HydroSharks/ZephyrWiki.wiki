@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki du projet Zéphyr !
+# Bienvenue sur le Wiki du projet Zéphyr !
 
 ## Objectif de ce wiki : 
 * Tenir à jour les avancés sur le projet ;
