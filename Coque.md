@@ -24,6 +24,9 @@ La boite N°1 sera complètement étanche et séparée des autres boites, une bo
 
 Les boites suivantes, à savoir les boites N°2 à N°5 seront étanches les unes des autres dans le bas. Par contre, elles seront toutes reliées par les câbles d'alimentation électrique d'alimentation et d'information. (Pour plus d'information voir [Page Électricité](Electricite))
 
+### Électricité
+Pour ce qui est de l'électricité, il faudra faire sortir des câbles à l'aide d'une interface de connexion avec du 5, 12, et 24V pour pouvoir alimenter les équipements extérieurs au boites.
+
 # Squelette
 
 <img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/Squelette.png?raw=true" alt="Squelette du Zéphyr" width=400/>
