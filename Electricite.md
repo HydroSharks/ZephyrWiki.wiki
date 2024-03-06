@@ -18,6 +18,8 @@ Les faisceaux électriques sont des tubes en PVC avec des raccords en **T** pour
 
 De plus, la baie de capteur est alimenté par le haut de chaque côté par un flexible étanche, un pour l'information et un pour la puissance comme toujours (Se référer à l'[arrangement](BaieDeCapteur#arrangement) de la baie de capteur pour plus de détail). D'où le choix de faire passer les faisceaux à l'extérieur.
 
+Dans la boite n°3, il est prévu de mettre le contrôleur de charge ainsi que le boîtier à fusible. Les deux seront monter sur rails verticaux à l'intérieur des boites afin de pouvoir manipuler les équipements plus facilement.
+
 # Cahiers des charges
 
 ## Cahier des charges - Autonomie énergétique
