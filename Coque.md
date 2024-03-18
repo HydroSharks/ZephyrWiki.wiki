@@ -29,6 +29,15 @@ Pour ce qui est de l'électricité, il faudra faire sortir des câbles à l'aide
 
 # Squelette
 
+Largeur des encoches des couples (Partie remplie sur les couples)
+- couple 2 : 102.5 mm
+- couple 3 : 145 mm
+- couple 4 : 155 mm
+- couple 5 : 160 mm
+- couple 6 : 160 mm
+- couple 7 : 150 mm
+- couple 8 : 140 mm
+
 <img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/Squelette.png?raw=true" alt="Squelette du Zéphyr" width=400/>
 
 # Armature
