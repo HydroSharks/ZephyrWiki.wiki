@@ -8,6 +8,15 @@ Le profil d'aile prévue pour les voiles est le même que celui des [**AC-72**](
 
 # Plan principal
 
+La voile est composée de plusieurs gabarits qui vont donner la forme à la voile, et de bloc support (1 en haut et 1 en bas), ces derniers seront visser directement sur les mâts.  
+Sur le bloc support du haut, on retrouve le système de maintien du volet et des point de fixation pour des câbles. Ces câbles seront tendus du bloc d'en haut au bloc d'en bas afin d'assurer la forme du bord d'attaque du tissu face au vent.
+
+Pour tendre les voiles, l'idée qui semble la plus convaincante (Fabien) est d'utiliser des loquets à bascule de ce type-là. La vis permettra de régler la tension sur la voile de manière plutôt précise (1 demi-tour de vis). Ces loquets sont en Inox avec une capacité de maintien de 100 kg. [lien](https://www.amazon.fr/EXLECO-Capacit%C3%A9-R%C3%A9tention-Sauterelles-R%C3%A9glable/dp/B09P863CTS?th=1) L'avantage principale de ce loquet est que l'on peut le cadenasser et empêché que la voile se détende avec les vibrations.
+
+Pour gagner du poids sur la voile, les gabarits sont évidés à plusieurs endroits, **une étude mécanique doit valider leur résistance**.
+
+<img src="https://github.com/HydroSharks/ZephyrWiki/blob/main/loquetABascule.jpg?raw=true" width=400 title="Profil d'aile des voiles du Zéphyr" alt="Profil ailes Zéphyr">
+
 ## Système de commande
 
 # Volet
