@@ -93,7 +93,13 @@ Une station suspendue sur amortisseur afin de remplir de rôle de plateforme ant
 - Passage des câbles d'information (Cf [Page électricité](Electricite))
 - Capteur de température
 - Capteur hygrométrique
-- 
+
+Dans cette boite, les équipements sont sur des glissières leurs permettant d'être relevé grâce à une poignée. Fixé sur les deux lambourdes sur les côtés de la boite. Les câbles des équipements doivent être assez grand pour que relevé le plan ne tire pas sur les câbles. [Type de glissières pensé](https://www.leroymerlin.fr/produits/quincaillerie/quincaillerie-du-meuble/compas-verin-coulisseau-coulisse/lot-de-2-coulisses-pour-tiroir-a-billes-hettich-45-kg-l-25-cm-70206941.html)
+> [!WARNING]
+> La taille entre le puits de dérive et le bord de la boite est exigu, il est donc nécessaire que le système soit le plus compact possible.
+
+> [!WARNING]
+> Regarder comment fixer les câbles sur le contrôleur de charge, ils peuvent être dirigés vers le puits de dérive. Regarder pour acheter des coudes pour des connexions plus fiables
 
 ## Boite N°4
 
