@@ -27,6 +27,25 @@ Les boites suivantes, à savoir les boites N°2 à N°5 seront étanches les une
 ### Électricité
 Pour ce qui est de l'électricité, il faudra faire sortir des câbles à l'aide d'une interface de connexion avec du 5, 12, et 24V pour pouvoir alimenter les équipements extérieurs au boites.
 
+# Dimensions
+
+## Coque
+4680 mm long
+581 mm high
+692 mm wide
+
+## Flotteur
+2325 mm long
+300 mm high
+480 mm high (avec brides)
+300 mm wide
+
+## All at least this dimensions
+4.7 m long
+3.8 m high (overall)
+3.3 m wide
+
+
 # Squelette
 
 Largeur des encoches des couples (Partie remplie sur les couples)

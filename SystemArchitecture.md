@@ -18,7 +18,7 @@ C'est à ce niveau que la communication entre l'opérateur et le Zéphyr se fait
 
 ## Navigation, mission et contrôle
 
-Dans ce niveau se trouve tous les algorithmes de décision du bateau, on y trouve donc tous les capteurs de compréhension de l'environnement extérieur.  
+Dans ce niveau se trouve tous les algorithmes de décision du bateau, on y trouve aussi tous les capteurs de compréhension de l'environnement extérieur.  
 * GPS
 * Station météo
 * Caméras
@@ -51,7 +51,7 @@ Schéma récapitulatif :
 
 # Niveau 1
 
-Nous choisirons dans le cas du Zéphyr un contrôleur de charge de type MPPT pour (Maximum power point tracking), ce type de régulateur permet de maximiser l'énergie extraite des panneaux solaire même si les conditions varient. Il a un très bon rendement (meilleur que le régulateur PWM) et permet d'augmenter la durée de vie des batteries. [Wikipédia](https://en.wikipedia.org/wiki/Maximum_power_point_tracking).
+Nous choisirons dans le cas du Zéphyr un contrôleur de charge de type MPPT pour (Maximum Power Point Tracking), ce type de régulateur permet de maximiser l'énergie extraite des panneaux solaire même si les conditions varient. Il a un très bon rendement (meilleur que le régulateur PWM) et permet d'augmenter la durée de vie des batteries. [Wikipédia](https://en.wikipedia.org/wiki/Maximum_power_point_tracking).
 
 Deux nombres sont marqués sur les contrôleurs de charges, le premier (150 dans notre cas) est la tension à vide du parc de panneaux photovoltaïque. Le deuxième nombre séparé par une barre (35 dans notre cas) est le courant maximal que le contrôleur est capable de transmettre aux batteries, il est très important que cette valeur soit en dessous de l'intensité maximale en charge des batteries.
 Il est possible d'avoir une idée du dimensionnement du régulateur de charge en allant directement sur le site de [Victron Energy](https://www.victronenergy.fr/mppt-calculator)
